@@ -6,9 +6,8 @@
 
 import collections, importlib, math
 
-from . import shaper_defs
-from . import shaper_calibrate
-
+shaper_defs = importlib.import_module(".shaper_defs", "extras")
+shaper_calibrate = importlib.import_module(".shaper_calibrate", "extras")
 
 ExtruderSmootherCfg = collections.namedtuple(
     "ExtruderSmootherCfg", ("order", "freq_opt_range")
